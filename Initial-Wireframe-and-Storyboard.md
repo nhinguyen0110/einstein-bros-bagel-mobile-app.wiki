@@ -7,7 +7,7 @@
 # Initial Wireframe sketch
 Below is a draft sketch of the UI (wireframe mockup):
 
-[Wireframe](https://github.com/nhinguyen0110/einstein-bros-bagel-mobile-app/blob/d9cccaa05d176d6851d9ca9933b5cfee7eca66e4/images/wirefame.pdf)
+(![](https://github.com/nhinguyen0110/einstein-bros-bagel-mobile-app/blob/d9cccaa05d176d6851d9ca9933b5cfee7eca66e4/images/wirefame.pdf))
 
 <!-- ## = Heading 2 just like Word but made for websites to render -->
 <!-- using 1. and then each other number sets up a numbered list (use * for bullet-points) -->
@@ -37,7 +37,7 @@ Designing a food ordering app for Einstein Bros Bagels involves several essentia
 # Storyboard
 Below is the storyboard indicating user path in placing an order at Einstein Bros Bagel.
 
-[Storyboard](https://github.com/nhinguyen0110/einstein-bros-bagel-mobile-app/blob/d9cccaa05d176d6851d9ca9933b5cfee7eca66e4/images/storyboard.png)
+(![](https://github.com/nhinguyen0110/einstein-bros-bagel-mobile-app/blob/d9cccaa05d176d6851d9ca9933b5cfee7eca66e4/images/storyboard.png))
 
 <!-- Now we'll add the issues from web to mobile: underscore (_) = italic whatever between, double (__) = bold it or just use the menu -->
 ## Changes made to convert functions
