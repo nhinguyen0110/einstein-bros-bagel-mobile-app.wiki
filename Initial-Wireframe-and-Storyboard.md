@@ -7,7 +7,7 @@
 # Initial Wireframe sketch
 Below is a draft sketch of the UI (wireframe mockup):
 
-![](https://github.com/nhinguyen0110/einstein-bros-bagel-mobile-app/blob/d9cccaa05d176d6851d9ca9933b5cfee7eca66e4/images/wirefame.jpg)
+![](https://github.com/nhinguyen0110/einstein-bros-bagel-mobile-app/blob/a34c2dcebcf2c515c1315ca575d360e53d2359c4/images/wirefame.jpg)
 
 <!-- ## = Heading 2 just like Word but made for websites to render -->
 <!-- using 1. and then each other number sets up a numbered list (use * for bullet-points) -->
