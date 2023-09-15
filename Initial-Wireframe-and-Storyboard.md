@@ -36,6 +36,7 @@ Designing a food ordering app for Einstein Bros Bagels involves several essentia
 
 # Storyboard
 Below is the storyboard indicating user path in placing an order at Einstein Bros Bagel.
+
 [Storyboard](https://github.com/nhinguyen0110/einstein-bros-bagel-mobile-app/blob/d9cccaa05d176d6851d9ca9933b5cfee7eca66e4/images/storyboard.png)
 
 <!-- Now we'll add the issues from web to mobile: underscore (_) = italic whatever between, double (__) = bold it or just use the menu -->
