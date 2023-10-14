@@ -1,0 +1,14 @@
+# Einstein Bros Bagels Mobile App User Experience Survey
+
+## Form Description
+
+1. Questions Choice:
+This elicitation form aims to gather comprehensive feedback on the user experience of the Einstein Bros Bagels mobile app for food orders. The carefully crafted questions cover a spectrum of topics, including user frequency, preferences, challenges faced, and suggestions for improvements. The form seeks to understand users' perceptions of the app's features, overall ordering experience, and the role of promotions and loyalty rewards in their decision-making. The diverse range of questions ensures a holistic understanding of user interactions with the app.
+
+2. Theme Design Choices:
+The questions were chosen strategically to cover key aspects of the user journey, from app usage frequency to specific menu preferences and challenges faced during the ordering process. The design choices prioritize open-ended responses to capture nuanced feedback, allowing users to express their thoughts freely. The use of a rating scale for certain questions, such as the likelihood of recommending the app, aims to quantify sentiments for easier analysis. The neutral background color was selected to maintain a professional and clean aesthetic, minimizing distractions for respondents.
+
+3. Summary of Result:
+
+## Example Image of Form
+![](images/Einstein Bros Bagels Mobile App User Experience Survey.pdf)
