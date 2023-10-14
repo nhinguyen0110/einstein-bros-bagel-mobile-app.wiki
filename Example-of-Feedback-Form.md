@@ -11,5 +11,5 @@ The questions were chosen strategically to cover key aspects of the user journey
 3. Summary of Result:
 
 ## Example Image of Form
-![](images/0001.jpg)
-![](images/0002.jpg)
+
+[https://github.com/nhinguyen0110/einstein-bros-bagel-mobile-app/blob/c58cc91336ddc060a2b3d8f768b0738495b01d2b/images/0001.jpg](https://github.com/nhinguyen0110/einstein-bros-bagel-mobile-app/blob/c58cc91336ddc060a2b3d8f768b0738495b01d2b/images/0001.jpg)
