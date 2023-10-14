@@ -12,7 +12,6 @@ The questions were chosen strategically to cover key aspects of the user journey
 Most people find that the customization menus and order history tracking functions are user-friendly to them. The average rating of general ordering experience is 9.5. Some other functions that we need to focus on enhancement are integration with loyalty programs, faster order processing, and in-app promotions and discounts. Overall, the customers will likely recommend the app to their friends or colleagues due to our rate of 8.0.
 ![](https://github.com/nhinguyen0110/einstein-bros-bagel-mobile-app/blob/fa0c10ee9ddd68c1d4f80b7068da67b61aa716dc/images/0002.jpg)
 ![](https://github.com/nhinguyen0110/einstein-bros-bagel-mobile-app/blob/fa0c10ee9ddd68c1d4f80b7068da67b61aa716dc/images/0003.jpg)
-![](https://github.com/nhinguyen0110/einstein-bros-bagel-mobile-app/blob/fa0c10ee9ddd68c1d4f80b7068da67b61aa716dc/images/0004.jpg)
 ![](https://github.com/nhinguyen0110/einstein-bros-bagel-mobile-app/blob/fa0c10ee9ddd68c1d4f80b7068da67b61aa716dc/images/0005.jpg)
 ![](https://github.com/nhinguyen0110/einstein-bros-bagel-mobile-app/blob/fa0c10ee9ddd68c1d4f80b7068da67b61aa716dc/images/0006.jpg)
 ## Example Image of Form
