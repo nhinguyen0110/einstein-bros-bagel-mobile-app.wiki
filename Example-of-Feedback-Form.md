@@ -12,4 +12,12 @@ The questions were chosen strategically to cover key aspects of the user journey
 
 ## Example Image of Form
 
-[https://github.com/nhinguyen0110/einstein-bros-bagel-mobile-app/blob/c58cc91336ddc060a2b3d8f768b0738495b01d2b/images/0001.jpg](https://github.com/nhinguyen0110/einstein-bros-bagel-mobile-app/blob/c58cc91336ddc060a2b3d8f768b0738495b01d2b/images/0001.jpg)
+![](https://github.com/nhinguyen0110/einstein-bros-bagel-mobile-app/blob/c58cc91336ddc060a2b3d8f768b0738495b01d2b/images/0001.jpg)
+![](https://github.com/nhinguyen0110/einstein-bros-bagel-mobile-app/blob/1827c56cda1ced67ab96d28967c2cb89e6c41531/images/0002.jpg)
+![](https://github.com/nhinguyen0110/einstein-bros-bagel-mobile-app/blob/1827c56cda1ced67ab96d28967c2cb89e6c41531/images/0003.jpg)
+![](https://github.com/nhinguyen0110/einstein-bros-bagel-mobile-app/blob/1827c56cda1ced67ab96d28967c2cb89e6c41531/images/0004.jpg)
+![](https://github.com/nhinguyen0110/einstein-bros-bagel-mobile-app/blob/1827c56cda1ced67ab96d28967c2cb89e6c41531/images/0005.jpg)
+![](https://github.com/nhinguyen0110/einstein-bros-bagel-mobile-app/blob/1827c56cda1ced67ab96d28967c2cb89e6c41531/images/0006.jpg)
+![](https://github.com/nhinguyen0110/einstein-bros-bagel-mobile-app/blob/1827c56cda1ced67ab96d28967c2cb89e6c41531/images/0007.jpg)
+![](https://github.com/nhinguyen0110/einstein-bros-bagel-mobile-app/blob/1827c56cda1ced67ab96d28967c2cb89e6c41531/images/0008.jpg)
+![](https://github.com/nhinguyen0110/einstein-bros-bagel-mobile-app/blob/1827c56cda1ced67ab96d28967c2cb89e6c41531/images/0009.jpg)
