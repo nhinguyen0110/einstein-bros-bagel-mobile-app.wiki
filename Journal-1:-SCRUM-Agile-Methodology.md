@@ -4,13 +4,13 @@ SCRUM was considered due to its iterative and incremental approach, which aligns
 
 # Benefits and Disadvantages:
 
-## Benefits:
+1. Benefits:
 
 Flexibility: Adapting to changing requirements is easier with SCRUM.
 Transparency: Regular meetings and reviews ensure all team members are aware of project progress.
 Customer Satisfaction: Frequent deliveries allow stakeholders to see tangible progress, ensuring their needs are being met.
 
-## Disadvantages:
+2. Disadvantages:
 
 Time-Consuming Meetings: Daily stand-ups, sprint planning, and reviews can be time-intensive.
 Requires Experienced Team: SCRUM relies heavily on self-management, which may be challenging for less-experienced teams.
